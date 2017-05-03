@@ -2,8 +2,8 @@ Welcome to the math_scripts wiki!
 
 Public dropbox links for the most recent pdf builds:
 
-[GDIM](https://dl.dropboxusercontent.com/u/41359518/skript_gdim.pdf)
+[GDIM](https://www.dropbox.com/s/769dk0cy7gmf0uv/skript_gdim.pdf)
 
-[GEOM](https://dl.dropboxusercontent.com/u/41359518/skript_geo.pdf)
+[GEOM](https://www.dropbox.com/s/fmxzz2u05cnbg1q/skript_geo.pdf)
 
-[MINT](https://dl.dropboxusercontent.com/u/41359518/skript_mint.pdf)
+[MINT](https://www.dropbox.com/s/pkjx1juzyk6zu66/skript_mint.pdf)
