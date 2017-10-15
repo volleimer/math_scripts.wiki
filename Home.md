@@ -7,3 +7,7 @@ Public dropbox links for the most recent pdf builds:
 [GEOM](https://www.dropbox.com/s/fmxzz2u05cnbg1q/skript_geo.pdf)
 
 [MINT](https://www.dropbox.com/s/pkjx1juzyk6zu66/skript_mint.pdf)
+
+[STOC](https://www.dropbox.com/s/il0vgdff686msbv/master.pdf)
+
+[OPTINUM](https://www.dropbox.com/s/zb7dtp79xx5nmmc/master.pdf)
