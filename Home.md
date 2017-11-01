@@ -10,4 +10,6 @@ Public dropbox links for the most recent pdf builds:
 
 [STOC](https://www.dropbox.com/s/il0vgdff686msbv/master.pdf)
 
+[STOCHV](https://www.dropbox.com/s/3t6lv7op8q7lech/master.pdf)
+
 [OPTINUM](https://www.dropbox.com/s/zb7dtp79xx5nmmc/master.pdf)
