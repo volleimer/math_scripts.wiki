@@ -17,3 +17,5 @@ Public dropbox links for the most recent pdf builds:
 [STOCHV1](https://www.dropbox.com/s/npeihinzb84lcp1/master.pdf)
 
 [OPTINUM1](https://www.dropbox.com/s/n027r9a3nn04z2l/master.pdf)
+
+[OPTINUM2](https://www.dropbox.com/s/ufadiv6ryxg83nr/master.pdf)
