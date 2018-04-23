@@ -8,8 +8,10 @@ Public dropbox links for the most recent pdf builds:
 
 [MINT](https://www.dropbox.com/s/pkjx1juzyk6zu66/skript_mint.pdf)
 
+[MOSIM1](https://www.dropbox.com/s/niput3nzeq6m2ek/master.pdf)
+
 [STOC](https://www.dropbox.com/s/il0vgdff686msbv/master.pdf)
 
-[STOCHV](https://www.dropbox.com/s/npeihinzb84lcp1/master.pdf)
+[STOCHV1](https://www.dropbox.com/s/npeihinzb84lcp1/master.pdf)
 
-[OPTINUM](https://www.dropbox.com/s/n027r9a3nn04z2l/master.pdf)
+[OPTINUM1](https://www.dropbox.com/s/n027r9a3nn04z2l/master.pdf)
