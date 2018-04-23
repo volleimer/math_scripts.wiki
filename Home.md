@@ -10,6 +10,8 @@ Public dropbox links for the most recent pdf builds:
 
 [MOSIM1](https://www.dropbox.com/s/niput3nzeq6m2ek/master.pdf)
 
+[MOSIM2](https://www.dropbox.com/s/tx7l5ova0vwr9mu/master.pdf)
+
 [STOC](https://www.dropbox.com/s/il0vgdff686msbv/master.pdf)
 
 [STOCHV1](https://www.dropbox.com/s/npeihinzb84lcp1/master.pdf)
