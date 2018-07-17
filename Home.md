@@ -18,4 +18,4 @@ Public dropbox links for the most recent pdf builds:
 
 [OPTINUM1](https://www.dropbox.com/s/n027r9a3nn04z2l/master.pdf)
 
-[OPTINUM2](https://www.dropbox.com/s/ufadiv6ryxg83nr/master.pdf)
+[OPTINUM2](https://www.dropbox.com/s/k3elbxmdomi5388/master.pdf)
